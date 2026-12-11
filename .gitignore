@@ -1,0 +1,9 @@
+# Ambiente virtual
+.venv/
+
+# Dados do VPT (~4,5 GB) — baixe de novo pelos índices em github.com/openai/Video-Pre-Training
+data/*
+!data/combat_index.tsv
+
+__pycache__/
+*.pyc
